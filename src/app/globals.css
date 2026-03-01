@@ -1,0 +1,299 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F8F9FA;
+  --foreground: #1E293B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Navy Primary Scale */
+  --color-primary-50:  #EEF2F7;
+  --color-primary-100: #D4DDED;
+  --color-primary-200: #A9BBDB;
+  --color-primary-300: #7E99C9;
+  --color-primary-400: #5377B7;
+  --color-primary-500: #2D4A7A;
+  --color-primary-600: #1B2A4A;
+  --color-primary-700: #152240;
+  --color-primary-800: #101A33;
+  --color-primary-900: #0B1226;
+
+  /* Gold Accent */
+  --color-accent-500: #C8A96E;
+  --color-accent-600: #B89555;
+
+  --color-warning-500: #F57C00;
+  --color-warning-600: #E65100;
+
+  --color-danger-500: #ef4444;
+  --color-danger-600: #dc2626;
+
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F8F9FA;
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+  --color-border: #E2E8F0;
+
+  --font-sans: var(--font-noto-sans-jp), "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface-alt);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Manual Content Styles */
+.manual-content h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-primary-600);
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-primary-200);
+}
+
+.manual-content h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--color-primary-500);
+}
+
+.manual-content h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.manual-content p {
+  margin-bottom: 0.75rem;
+  line-height: 1.75;
+}
+
+.manual-content ol,
+.manual-content ul {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.manual-content ol {
+  list-style-type: decimal;
+}
+
+.manual-content ul {
+  list-style-type: disc;
+}
+
+.manual-content li {
+  margin-bottom: 0.35rem;
+  line-height: 1.7;
+}
+
+.manual-content strong {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.manual-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.manual-content th {
+  background: var(--color-primary-50);
+  color: var(--color-primary-600);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-border);
+}
+
+.manual-content td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+}
+
+.manual-content tr:nth-child(even) td {
+  background: var(--color-surface-alt);
+}
+
+/* Callout boxes */
+.manual-content .callout {
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.manual-content .callout-warning {
+  background: #fef3c7;
+  border-left: 4px solid var(--color-warning-500);
+  color: #92400e;
+}
+
+.manual-content .callout-info {
+  background: var(--color-primary-50);
+  border-left: 4px solid var(--color-primary-500);
+  color: var(--color-primary-700);
+}
+
+.manual-content .callout-gold {
+  background: #fdf8ef;
+  border-left: 4px solid var(--color-accent-500);
+  color: #7c6a3a;
+}
+
+/* Script block styles */
+.manual-content .script-block {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.manual-content .script-block .label {
+  display: inline-block;
+  background: var(--color-accent-500);
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Info/Warning boxes */
+.manual-content .info-box {
+  background: var(--color-primary-50);
+  border-left: 4px solid var(--color-primary-500);
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary-700);
+}
+
+.manual-content .warning-box {
+  background: #fef3c7;
+  border-left: 4px solid var(--color-warning-500);
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+  color: #92400e;
+}
+
+/* Memo/Point box */
+.manual-content .memo-box {
+  background: #fdf8ef;
+  border: 1px solid var(--color-accent-500);
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.manual-content .memo-box .badge {
+  display: inline-block;
+  background: var(--color-accent-500);
+  color: white;
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Scene Guide Styles */
+.manual-content a.scene-card {
+  display: block !important;
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 0.75rem !important;
+  padding: 1rem 1.25rem !important;
+  margin-bottom: 0.75rem !important;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+  cursor: pointer;
+}
+
+.manual-content a.scene-card:hover {
+  border-color: var(--color-primary-300) !important;
+  box-shadow: 0 2px 8px rgba(27, 42, 74, 0.1);
+  transform: translateY(-1px);
+}
+
+.manual-content a.scene-card .scene-situation {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.manual-content a.scene-card .scene-description {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.manual-content a.scene-card .scene-reference {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary-600);
+  background: var(--color-primary-50);
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+/* Scene category header */
+.manual-content .scene-category {
+  background: var(--color-primary-600);
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.manual-content .scene-category.good {
+  background: #059669;
+}
+
+.manual-content .scene-category.neutral {
+  background: #2D4A7A;
+}
+
+.manual-content .scene-category.concerned {
+  background: #d97706;
+}
+
+.manual-content .scene-category.difficult {
+  background: #9333ea;
+}
+
+.manual-content .scene-category.risk {
+  background: #dc2626;
+}
